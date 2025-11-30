@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+.env
+*.csv  # Don't commit large datasets
+book_analysis_visualizations.png
+book_clusters.png

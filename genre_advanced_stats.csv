@@ -1,0 +1,5 @@
+,Rating,Rating,Rating,Price,Price,Reviews
+,mean,std,count,mean,median,sum
+Genre,,,,,,
+Fiction,4.65,0.27,240,10.85,9.0,3764110
+Non Fiction,4.6,0.19,310,14.84,12.0,2810195
